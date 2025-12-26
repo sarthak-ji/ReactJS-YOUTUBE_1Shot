@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS</title>
+    <!-- Tailwind used through CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex justify-center">
+    <div class=" bg-white h-72 max-w-xl border-2 rounded-md mt-9">
+        <div class="bg-gradient-to-r from-blue-600 via-cyan-500 to-purple-900 h-16 flex items-center justify-center">
+            <h3 class="font-bold text-neutral-100 ">News you can Trust.</h3>
+        </div>
+        <div>
+            <h3 class="font-semibold flex items-center justify-center mt-7">Stay up to date with the Latest!</h3>
+            <p class="flex items-center justify-center pl-8 pr-10">Subscribe to our newsletter for the latest news straight into your inbox</p>
+        </div>
+        <div class="flex items-center justify-center ">
+            <input type="text" placeholder="you@example.com" class="rounded-md font-thin mt-3 text-sm bg-blue-100 p-2 pl-12">
+        </div>
+        <div class="flex justify-center">
+            <button class="bg-blue-600 hover:bg-blue-700 text-xs rounded-4xl mt-2 pl-16 pr-16 pt-2 pb-2  text-white">Subscribe Now</button>
+        </div>
+        <p class="text-xs flex justify-center m-1">We value your privacy</p>
+    </div>
+</body>
+
+</html>
